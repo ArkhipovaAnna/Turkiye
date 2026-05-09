@@ -1,0 +1,70 @@
+.contacts {
+    margin: 160px 397px 174px;
+    text-align: center;
+}
+
+.contacts-circle {
+    position: relative;
+    margin: 0 auto;
+    max-width: 120px;
+    max-height: 120px;
+}
+
+.contacts-circle img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    z-index: 1;
+}
+
+.contacts-circle::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    right: 4px;
+    height: 61px;
+    width: 61px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    z-index: 0;
+}
+
+.contacts h2 {
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 0.7;
+}
+
+.contacts p {
+    margin: 20px 0 30px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+@media (max-width: 1250px) {
+    .contacts {
+        margin: 160px 189px;
+    }
+}
+
+@media (max-width: 850px) {
+    .contacts {
+        margin: 89px 20px 82px;
+    }
+
+    .contacts-circle {
+        max-width: 90px;
+        max-height: 90px;
+    }
+
+    .contacts h2 {
+        font-size: 36px;
+    }
+
+    .contacts p {
+        margin: 12px 0 20px;
+        font-size: 14px;
+    }
+
+}

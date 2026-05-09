@@ -1,0 +1,109 @@
+.pinkblock {
+    height: auto;
+    color: #ffffff;
+    text-align: center;
+    background-color: #F84646;
+    border: 1px solid #F84646;
+}
+
+.pinkblock-text {
+    margin: 70px 150px;
+}
+
+.pinkblock-text h2 {
+    font-weight: 800;
+    font-size: 50px;
+    line-height: 1.33;
+}
+
+.pinkblock-text>p {
+    margin: 15px 0 60px;
+    font-size: 20px;
+    line-height: 1.77;
+}
+
+.pinkblock-container {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 30px;
+    align-items: center;
+}
+
+.pinkblock-unit p {
+    max-width: 180px;
+    text-align: start;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+@media (max-width: 1250px) {
+    .pinkblock-text {
+        margin: 45px 55px;
+    }
+
+    .pinkblock-text h2 {
+        font-size: 48px;
+    }
+
+    .pinkblock-text>p {
+        margin: 15px 0 40px;
+        font-size: 18px;
+    }
+
+    .pinkblock-unit p {
+        font-size: 14px;
+    }
+
+}
+
+
+@media (max-width: 950px) {
+
+    .pinkblock-text h2 {
+        font-size: 46px;
+    }
+
+    .pinkblock-text>p {
+        font-size: 16px;
+    }
+
+    .pinkblock-unit p {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .pinkblock-text {
+        margin: 50px 20px 84px;
+    }
+
+    .pinkblock-text h2 {
+        font-size: 36px;
+    }
+
+    .pinkblock-text>p {
+        margin-bottom: 50px;
+        font-size: 14px;
+    }
+
+    .pinkblock-container {
+        flex-direction: column;
+        row-gap: 40px;
+    }
+
+    .pinkblock-unit p {
+        max-width: 70%;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .pinkblock-container img {
+        transform: rotate(90deg);
+    }
+
+}

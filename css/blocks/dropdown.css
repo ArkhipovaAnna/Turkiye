@@ -1,0 +1,53 @@
+.dropdown {
+    opacity: 0;
+}
+
+.dropdown-content {
+    opacity: 0;
+    position: absolute;
+    width: 90%;
+    margin-top: 10px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 10px rgba(255, 255, 255, 0.5);
+}
+
+#menu,
+.fa-times {
+    display: none;
+}
+
+.dropdown-item a {
+    display: block;
+    padding: 9px 10px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 2;
+    color: #000;
+    transition: all 0.3s ease-in;
+}
+
+.dropdown-item a:hover {
+    color: var(--accent);
+    transform: scale(1.1);
+}
+
+@media (max-width: 850px) {
+    .dropdown {
+        opacity: 1;
+    }
+
+    #menu:checked~.dropdown-content {
+        opacity: 1;
+    }
+
+    #menu:checked~label .fa-bars {
+        display: none;
+    }
+
+    #menu:checked~label .fa-times {
+        display: block;
+    }
+
+}

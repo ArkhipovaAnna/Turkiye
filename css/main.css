@@ -1,0 +1,14 @@
+/*Базовые стили*/
+@import "./base/base.css";
+@import "./base/reset.css";
+
+/*Блоки*/
+@import "./blocks/header.css";
+@import "./blocks/button.css";
+@import "./blocks/desc.css";
+@import "./blocks/dropdown.css";
+@import "./blocks/pinkblock.css";
+@import "./blocks/managment.css";
+@import "./blocks/company.css";
+@import "./blocks/contacts.css";
+@import "./blocks/footer.css";

@@ -1,0 +1,159 @@
+.desc {
+    padding: 120px 144px 140px;
+    text-align: center;
+}
+
+.desc h2 {
+    font-weight: 800;
+    font-size: clamp(1.5rem, 1.227rem + 1.36vw, 2.25rem);
+    /*Шрифт будет меняться с 36рх до 24рх*/
+}
+
+.desc>p {
+    margin: 30px auto 90px;
+    max-width: 994px;
+    font-size: clamp(0.75rem, 0.477rem + 1.36vw, 1.5rem);
+    /*Шрифт будет меняться с 24рх до 12рх*/
+    line-height: 1.64;
+    letter-spacing: 0.01em;
+}
+
+.container-desc {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 85px;
+    column-gap: 116px;
+}
+
+.desc-unit {
+    margin: 0 auto;
+    max-width: 316px;
+    min-width: 257px;
+}
+
+.desc-unit h3 {
+    margin: 10px 0;
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.circle {
+    position: relative;
+    margin: 0 auto;
+    max-width: 76px;
+    max-height: 76px;
+}
+
+.circle img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    z-index: 1;
+}
+
+.circle::before {
+    content: "";
+    position: absolute;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.circle-pink::before {
+    top: 1px;
+    right: -3px;
+    background-color: #FF5391;
+}
+
+.circle-violet::before {
+    top: 7px;
+    left: -5px;
+    background-color: #7553FF;
+}
+
+.circle-blue::before {
+    top: 7px;
+    right: -14px;
+    background-color: #53C1FF;
+}
+
+.circle-sky-blue::before {
+    top: 5px;
+    left: -1px;
+    background-color: #53ACFF;
+}
+
+.circle-red::before {
+    top: -2px;
+    right: -7px;
+    background-color: #FF5353;
+}
+
+.circle-yellow::before {
+    top: -11px;
+    right: 3px;
+    background-color: #FFBA53;
+}
+
+@media (max-width: 1250px) {
+    .desc {
+        padding: 120px 86px 130px;
+    }
+
+    .container-desc {
+        padding: 0 44px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sky-blue-chartBar {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 2;
+        grid-row-end: 3;
+    }
+
+    .red {
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-start: 2;
+        grid-row-end: 3;
+    }
+
+}
+
+@media (max-width: 950px) {
+    .container-desc {
+        column-gap: 30px;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .desc {
+        padding: 60px 20px 90px;
+    }
+
+    .container-desc {
+        display: flex;
+        padding: 0 9px;
+        flex-direction: column;
+        row-gap: 80px;
+    }
+
+    .red {
+        order: 1;
+    }
+
+    .sky-blue-chartBar {
+        order: 2;
+    }
+
+    .yellow {
+        order: 3;
+    }
+
+    .blue-crown {
+        order: 4;
+    }
+}

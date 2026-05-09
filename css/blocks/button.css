@@ -1,0 +1,59 @@
+.button {
+    background-color: var(--accent);
+    border-radius: 5px;
+    line-height: 2;
+    color: #fff;
+    transition: all 0.5s ease-in;
+}
+
+.button:hover {
+    background-color: #cd1717;
+}
+
+.header-row .button {
+    width: 91px;
+    height: 40px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.mailing-list .button {
+    width: clamp(5.688rem, 4.665rem + 5.11vw, 8.5rem);
+    /*Ширина будет меняться со 136рх до 91 рх*/
+    height: clamp(3.125rem, 2.875rem + 1.25vw, 3.813rem);
+    /*Ширина будет меняться с 61рх до 50рх*/
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.managment-container .button {
+    width: 160px;
+    height: 48px;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+@media (max-width: 950px) {
+    .managment-container .button {
+        width: 100%;
+    }
+}
+
+.contacts .button {
+    width: 204px;
+    height: 70px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 0.8;
+    border-radius: 8px;
+}
+
+@media (max-width: 850px) {
+    .contacts .button {
+        width: 124px;
+        height: 42px;
+        font-size: 16px;
+    }
+}
